@@ -14,6 +14,22 @@ const router = createRouter({
       name: 'counter-demo',
       component: () => import('@/views/demos/CounterDemo.vue'),
     },
+    {
+      path: '/demo/dashboard',
+      component: () => import('@/views/demos/DashboardDemo.vue'),
+      children: [
+        {
+          path: '',
+          name: 'dashboard-demo',
+          component: () => import('@/views/demos/dashboard/DashboardPage.vue'),
+        },
+        {
+          path: 'widget',
+          name: 'widget-demo',
+          component: () => import('@/views/demos/dashboard/WidgetPage.vue'),
+        },
+      ],
+    },
     // 在这里添加更多 demo 路由
     // {
     //   path: '/demo/todo',

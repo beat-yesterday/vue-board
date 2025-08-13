@@ -58,6 +58,13 @@ const demoList = ref<Demo[]>([
     icon: '🔢',
   },
   {
+    id: 'dashboard',
+    title: 'Dashboard Demo',
+    description: '仪表板系统 - Widget管理和数据可视化',
+    path: '/demo/dashboard',
+    icon: '📊',
+  },
+  {
     id: 'todo',
     title: 'Todo List',
     description: 'Vue 3 Composition API 示例',
@@ -70,7 +77,7 @@ const demoList = ref<Demo[]>([
     title: 'Chart Demo',
     description: '图表组件展示',
     path: '/demo/chart',
-    icon: '📊',
+    icon: '📈',
     disabled: true,
   },
   {
